@@ -19,6 +19,7 @@
   },
   "hero": {
     "name": "Gonzalo Fourtané",
+    "photoAlt": "Retrato de Gonzalo Fourtané",
     "title": "Cloud Support Engineer / Desarrollador Backend",
     "tagline": "Soporte de Nivel 2 en seguridad e identidad de Microsoft 365 y desarrollo backend con TypeScript, Node.js y PostgreSQL, con años de experiencia liderando equipos bajo presión.",
     "linkedin": "LinkedIn",

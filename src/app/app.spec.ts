@@ -49,6 +49,7 @@ describe('App sections', () => {
     const el = fixture.nativeElement as HTMLElement;
 
     expect(el.querySelector('h1')?.textContent).toContain('Gonzalo Fourtané');
+    expect(el.querySelector('.hero__photo')?.getAttribute('alt')).toBe('Portrait of Gonzalo Fourtané');
     const external = el.querySelectorAll('.hero a[target="_blank"]');
     expect(external.length).toBe(2);
     external.forEach((a) => expect(a.getAttribute('rel')).toBe('noopener noreferrer'));

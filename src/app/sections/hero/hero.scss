@@ -5,6 +5,44 @@
     var(--color-bg);
 }
 
+.hero__layout {
+  display: grid;
+  gap: var(--space-6);
+  justify-items: start;
+
+  // Desktop: photo in the top-right corner, beside the name
+  @media (min-width: 48rem) {
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: var(--space-8);
+  }
+}
+
+.hero__photo {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid color-mix(in srgb, var(--color-accent) 55%, var(--color-border));
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--color-accent) 10%, transparent);
+
+  @media (min-width: 48rem) {
+    grid-column: 2;
+    grid-row: 1;
+    width: 12rem;
+    height: 12rem;
+  }
+}
+
+.hero__content {
+  min-width: 0;
+
+  @media (min-width: 48rem) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
 .hero__eyebrow {
   color: var(--color-accent);
   font-weight: 600;
