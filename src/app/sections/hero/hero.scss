@@ -19,8 +19,8 @@
 }
 
 .hero__photo {
-  width: 7rem;
-  height: 7rem;
+  width: 9rem;
+  height: 9rem;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid color-mix(in srgb, var(--color-accent) 55%, var(--color-border));
@@ -29,8 +29,8 @@
   @media (min-width: 48rem) {
     grid-column: 2;
     grid-row: 1;
-    width: 12rem;
-    height: 12rem;
+    width: 16rem;
+    height: 16rem;
   }
 }
 
