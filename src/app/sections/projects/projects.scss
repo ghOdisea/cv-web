@@ -171,23 +171,6 @@
   }
 }
 
-.shots__placeholder {
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: var(--space-2);
-  aspect-ratio: 16 / 10;
-  border: 1px dashed var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface-2);
-  color: var(--color-text-muted);
-  font-size: var(--fs-sm);
-
-  app-icon {
-    font-size: 1.75rem;
-  }
-}
-
 .projects {
   display: grid;
   gap: var(--space-6);

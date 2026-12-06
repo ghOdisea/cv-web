@@ -1,10 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Manual only until all content is reviewed and approved by the owner.
-# After approval, add:
-#   push:
-#     branches: [main]
+# Deploys on every push to main; can also be run manually.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

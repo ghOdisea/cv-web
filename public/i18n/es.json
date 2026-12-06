@@ -135,7 +135,6 @@
     "stack": "Stack",
     "architecture": "Arquitectura",
     "screenshots": "Capturas",
-    "screenshotSoon": "Captura próximamente",
     "eventPlatform": {
       "status": "En desarrollo",
       "name": "Plataforma de organización de eventos",

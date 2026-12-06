@@ -47,6 +47,4 @@ export class Projects {
   protected readonly caseStudy = content<CaseStudy>('projects.eventPlatform');
   protected readonly projects = content<Project[]>('projects.items');
   protected readonly isPending = isPending;
-  /** Placeholders shown until real screenshots are added. */
-  protected readonly placeholderSlots = [1, 2];
 }
