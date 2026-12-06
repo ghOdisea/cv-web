@@ -1,52 +1,64 @@
 <section class="hero" aria-labelledby="hero-title" *transloco="let t">
-  <div class="container">
-    @if (openToWork) {
-      <p class="hero__status"><span class="hero__status-dot" aria-hidden="true"></span>{{ t('hero.openToWork') }}</p>
-    }
-    <p class="hero__eyebrow">{{ t('hero.title') }}</p>
-    <h1 id="hero-title" class="hero__name">{{ t('hero.name') }}</h1>
-    <p class="hero__tagline">{{ t('hero.tagline') }}</p>
+  <div class="container hero__layout">
+    <img
+      class="hero__photo"
+      src="photo-480.webp"
+      srcset="photo-240.webp 240w, photo-480.webp 480w"
+      sizes="(min-width: 48rem) 12rem, 7rem"
+      width="480"
+      height="480"
+      fetchpriority="high"
+      [alt]="t('hero.photoAlt')"
+    />
+    <div class="hero__content">
+      @if (openToWork) {
+        <p class="hero__status"><span class="hero__status-dot" aria-hidden="true"></span>{{ t('hero.openToWork') }}</p>
+      }
+      <p class="hero__eyebrow">{{ t('hero.title') }}</p>
+      <h1 id="hero-title" class="hero__name">{{ t('hero.name') }}</h1>
+      <p class="hero__tagline">{{ t('hero.tagline') }}</p>
 
-    <ul role="list" class="hero__actions">
-      <li>
-        <a
-          class="btn btn--primary"
-          [href]="profile.linkedin"
-          target="_blank"
-          rel="noopener noreferrer"
-          [attr.aria-label]="t('hero.linkedinLabel')"
-        >
-          <app-icon name="linkedin" /> {{ t('hero.linkedin') }}
-        </a>
-      </li>
-      <li>
-        <a
-          class="btn"
-          [href]="profile.github"
-          target="_blank"
-          rel="noopener noreferrer"
-          [attr.aria-label]="t('hero.githubLabel')"
-        >
-          <app-icon name="github" /> {{ t('hero.github') }}
-        </a>
-      </li>
-      <li>
-        <a class="btn" [href]="mailto()" [attr.aria-label]="t('hero.emailLabel')">
-          <app-icon name="mail" /> {{ t('hero.email') }}
-        </a>
-      </li>
-      <li>
-        @if (cvPdf(); as pdf) {
-          <a class="btn" [href]="pdf" download>
-            <app-icon name="download" /> {{ t('hero.downloadCv') }}
+      <ul role="list" class="hero__actions">
+        <li>
+          <a
+            class="btn btn--primary"
+            [href]="profile.linkedin"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="t('hero.linkedinLabel')"
+          >
+            <app-icon name="linkedin" /> {{ t('hero.linkedin') }}
           </a>
-        } @else {
-          <button type="button" class="btn" disabled>
-            <app-icon name="download" /> {{ t('hero.downloadCv') }}
-            <span class="btn__note">{{ t('hero.cvSoon') }}</span>
-          </button>
-        }
-      </li>
-    </ul>
+        </li>
+        <li>
+          <a
+            class="btn"
+            [href]="profile.github"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="t('hero.githubLabel')"
+          >
+            <app-icon name="github" /> {{ t('hero.github') }}
+          </a>
+        </li>
+        <li>
+          <a class="btn" [href]="mailto()" [attr.aria-label]="t('hero.emailLabel')">
+            <app-icon name="mail" /> {{ t('hero.email') }}
+          </a>
+        </li>
+        <li>
+          @if (cvPdf(); as pdf) {
+            <a class="btn" [href]="pdf" download>
+              <app-icon name="download" /> {{ t('hero.downloadCv') }}
+            </a>
+          } @else {
+            <button type="button" class="btn" disabled>
+              <app-icon name="download" /> {{ t('hero.downloadCv') }}
+              <span class="btn__note">{{ t('hero.cvSoon') }}</span>
+            </button>
+          }
+        </li>
+      </ul>
+    </div>
   </div>
 </section>
