@@ -3,24 +3,9 @@ import { TranslocoDirective } from '@jsverse/transloco';
 import { content } from '../../core/i18n/content';
 
 interface SkillGroup {
-  /** i18n key under `skills.` for the group title. */
-  key: 'm365' | 'backend' | 'devops' | 'methodologies' | 'familiar';
-  items: readonly string[];
+  title: string;
+  items: string[];
 }
-
-const SKILL_GROUPS: readonly SkillGroup[] = [
-  { key: 'm365', items: ['Exchange Online', 'Entra ID', 'Defender', 'Purview', 'Azure'] },
-  {
-    key: 'backend',
-    items: ['TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'REST APIs', 'Hexagonal Architecture', 'Socket.io'],
-  },
-  {
-    key: 'devops',
-    items: ['Docker', 'Git', 'GitHub Actions (CI/CD)', 'Linux', 'PowerShell', 'Bash', 'SMTP'],
-  },
-  { key: 'methodologies', items: ['Agile (Scrum)'] },
-  { key: 'familiar', items: ['Angular', 'Go (intro)'] },
-];
 
 @Component({
   selector: 'app-skills',
@@ -30,6 +15,6 @@ const SKILL_GROUPS: readonly SkillGroup[] = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Skills {
-  protected readonly groups = SKILL_GROUPS;
+  protected readonly groups = content<SkillGroup[]>('skills.groups');
   protected readonly soft = content<string[]>('skills.softItems');
 }

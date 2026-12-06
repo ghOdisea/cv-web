@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gonzalo Fourtané — Technical Support Engineer y Back End Developer",
-    "description": "Ex Cloud Support Engineer (seguridad e identidad de Microsoft 365) con experiencia en desarrollo backend con TypeScript y Node.js. Abierto a nuevas oportunidades."
+    "title": "Gonzalo Fourtané — Cloud Support Engineer y desarrollador backend",
+    "description": "Cloud Support Engineer (Microsoft 365 Security & Compliance) y desarrollador backend (TypeScript, Node.js, PostgreSQL). Abierto a nuevas oportunidades."
   },
   "nav": {
     "skip": "Saltar al contenido",
@@ -19,8 +19,8 @@
   },
   "hero": {
     "name": "Gonzalo Fourtané",
-    "title": "Technical Support Engineer / Back End Developer",
-    "tagline": "Tras más de 8 años liderando equipos de barra bajo presión, di el salto al soporte de seguridad cloud para empresas, y desarrollo software backend.",
+    "title": "Cloud Support Engineer / Desarrollador Backend",
+    "tagline": "Soporte de Nivel 2 en seguridad e identidad de Microsoft 365 y desarrollo backend con TypeScript, Node.js y PostgreSQL, con años de experiencia liderando equipos bajo presión.",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "email": "Email",
@@ -33,20 +33,20 @@
   },
   "about": {
     "title": "Sobre mí",
-    "text": "He trabajado como Cloud Support Engineer especializado en el ecosistema de seguridad e identidad de Microsoft 365 (Defender, Purview, Entra ID) y tengo experiencia en desarrollo backend con TypeScript y Node.js. Antes de dedicarme a la tecnología, pasé años liderando equipos de hostelería en entornos de alta presión, algo que ha marcado cómo gestiono incidencias, cómo me comunico con los clientes y cómo me hago cargo de los problemas."
+    "text": "Cloud Support Engineer y desarrollador backend. 1,5 años de soporte de Nivel 2 a clientes empresariales de Microsoft 365 en el equipo de Security & Compliance (Exchange Online, Microsoft Entra ID, Defender, Purview), y desarrollo backend con TypeScript, Node.js y PostgreSQL: APIs REST con arquitectura hexagonal, más de 260 tests automatizados y CI. Troubleshooting estructurado, PowerShell y comunicación clara en español e inglés. Antes de la tecnología, pasé años liderando equipos de hostelería en entornos de alta presión, algo que ha marcado cómo gestiono incidencias y cómo me hago cargo de los problemas."
   },
   "path": {
     "title": "Mi trayectoria",
     "items": [
       {
-        "period": "2012–2015",
-        "title": "Mantenimiento industrial y logística",
-        "text": "Empresa de gases del aire: diseño de tuberías en AutoCAD para cisternas de nitrógeno y oxígeno líquido, dirección de equipos en obra y control de stock del almacén."
+        "period": "2005–2017",
+        "title": "Base técnica",
+        "text": "Técnico electromecánico, estudios de Ingeniería Industrial (UTN) y delineante técnico en Air Liquide y Avedis: diseño de tuberías en AutoCAD para instalaciones criogénicas."
       },
       {
-        "period": "2015–2025",
+        "period": "2016–2026",
         "title": "Hostelería",
-        "text": "Bartender profesional y liderazgo de equipos en hoteles, restaurantes y grandes eventos (Barcelona)."
+        "text": "Bar Manager y Jefe de Barra en hoteles, restaurantes y grandes eventos (Barcelona)."
       },
       {
         "period": "2020–2023",
@@ -56,12 +56,12 @@
       {
         "period": "2024",
         "title": "Cambio de carrera",
-        "text": "Backend Developer NodeJS (Barcelona Activa / IT Academy), proyecto ITA-WIKI y hackathons."
+        "text": "Backend Developer NodeJS (Barcelona Activa / IT Academy), proyecto ITA-WIKI, hackathons y mi propia plataforma de staffing para eventos."
       },
       {
-        "period": "2025",
+        "period": "2025–2026",
         "title": "Seguridad cloud",
-        "text": "Cloud Support Engineer de Microsoft 365 en Concentrix."
+        "text": "Cloud Support Engineer de Microsoft 365 Security & Compliance en Concentrix."
       }
     ]
   },
@@ -69,28 +69,54 @@
     "title": "Experiencia",
     "tech": [
       {
-        "role": "Cloud Support Engineer, M365 Specialist",
-        "company": "Concentrix",
-        "period": "Feb 2025 – Sep 2025",
-        "text": "Soporte técnico de nivel 2 para entornos empresariales de Microsoft 365: resolución de incidencias complejas de seguridad, identidad y cumplimiento en Defender, Entra ID, Purview, Exchange Online y Azure, siguiendo las buenas prácticas de Microsoft."
+        "role": "Cloud Support Engineer, M365 Security & Compliance",
+        "company": "Concentrix · Remoto (oficina de A Coruña)",
+        "period": "Feb 2025 – Sep 2026",
+        "bullets": [
+          "Soporte de Nivel 2 en nombre de Microsoft a clientes empresariales de Microsoft 365, en español e inglés.",
+          "Incidencias de correo en Exchange Online (no entregado, cuarentena, phishing, spam) y de inicio de sesión, MFA y acceso condicional en Entra ID.",
+          "Casos de Microsoft Purview (etiquetas de confidencialidad, DLP, retención, eDiscovery); investigación de alertas e incidentes en Microsoft Defender.",
+          "PowerShell para logs de auditoría e investigación de usuarios; escalado de casos críticos a Microsoft, como recuperar en horas un tenant bloqueado.",
+          "Gestión de 10–12 casos abiertos a la vez (hasta unos 20 en picos) en DfM; valoraciones CSAT de 5 estrellas en los últimos meses."
+        ]
       },
       {
-        "role": "Backend Developer",
-        "company": "ITA-WIKI, IT Academy · Barcelona Activa",
+        "role": "Desarrollador Backend",
+        "company": "Plataforma de staffing para eventos · proyecto propio",
+        "period": "Oct 2024 – actualidad",
+        "bullets": [
+          "API REST en Node.js, TypeScript y Express con arquitectura hexagonal, manteniendo el dominio independiente de Express y PostgreSQL.",
+          "Reglas de capacidad de turnos en una única transacción y restricciones de PostgreSQL 17, evitando overbooking con peticiones concurrentes.",
+          "260+ tests con Vitest (unitarios, integración HTTP, repositorios contra PostgreSQL real con Testcontainers); CI en GitHub Actions ejecuta cada migración de Knex (up y down).",
+          "Control de acceso por roles con JWT (admin, manager, staff); desarrollo agéntico con Claude Code desde nov 2026."
+        ]
+      },
+      {
+        "role": "Desarrollador Backend",
+        "company": "ITA-WIKI · IT Academy, Barcelona Activa",
         "period": "Sep 2024 – Dic 2024",
-        "text": "Equipo Agile/Scrum. Mantenimiento y ampliación de servicios backend (TypeScript, Node.js, PostgreSQL). Lideré la migración de la base de datos de Prisma a Knex.js para mejorar el rendimiento y la escalabilidad. Desarrollé una funcionalidad con IA que genera textos descriptivos para los nuevos recursos."
+        "bullets": [
+          "Mantenimiento y evolución de servicios en TypeScript, Node.js y PostgreSQL en un equipo Agile/Scrum.",
+          "Equipo de 4 personas que migró la capa de datos de Prisma a Knex.js; funcionalidad con IA que genera textos descriptivos para nuevos recursos."
+        ]
       },
       {
         "role": "Bootcamp Backend NodeJS",
-        "company": "IT Academy",
+        "company": "IT Academy · Barcelona Activa",
         "period": "Mar – Sep 2024",
-        "text": "Chat en tiempo real con Socket.io; diseño y arquitectura de APIs; metodología Agile; introducción a Go."
+        "text": "18 semanas: chat en tiempo real con Socket.io; diseño y arquitectura de APIs; metodología Agile."
       }
     ],
     "hospitality": {
-      "summary": "Más de 8 años en hostelería (2015–2025)",
+      "summary": "Hostelería (2016–2026)",
       "hint": "Ver puestos",
       "items": [
+        {
+          "role": "Bar Manager y Jefe de Barra",
+          "company": "Barcelona",
+          "period": "2016 – 2026",
+          "text": "Segundo al mando del equipo de barra: planificación y formación de personal, resolución de problemas con alto volumen de trabajo."
+        },
         {
           "role": "Bar Manager, eventos",
           "company": "Catering 21 de Marzo",
@@ -114,14 +140,18 @@
       "earlier": "Lead Bartender en The Corner Hotel (4*, NN Hotels, 2017–2018); Surf House (2017); Lead Bartender en Ikibana y trabajo en bodega en la cervecería La Textil Collective (2023)."
     },
     "industry": {
-      "summary": "Mantenimiento industrial y logística (2012–2015)",
+      "summary": "Delineación industrial (2013–2017)",
       "hint": "Ver puesto",
       "items": [
         {
-          "role": "Mantenimiento — VRAC (transporte a granel)",
-          "company": "Empresa de gases del aire",
-          "period": "2012 – 2015",
-          "text": "Planos de tuberías de camiones cisterna para el transporte de nitrógeno y oxígeno líquido: desde el diseño 2D/3D de tuberías y diagramas de flujo en AutoCAD hasta la ejecución en obra, dirigiendo equipos de soldadores y mecánicos para montar las instalaciones en cliente. También dediqué gran parte de mi trabajo a organizar el almacén de materiales de toda la empresa (cientos de referencias), aplicando metodologías de organización y llevando el control de stock."
+          "role": "Delineante técnico",
+          "company": "Air Liquide · Avedis",
+          "period": "2013 – 2017",
+          "bullets": [
+            "Diseño de tuberías en AutoCAD para instalaciones criogénicas, incluidos tuberías 2D/3D y diagramas de flujo para camiones cisterna de nitrógeno y oxígeno líquido.",
+            "Ejecución en obra y servicio técnico in situ a clientes, entre ellos hospitales, dirigiendo equipos de soldadores y mecánicos.",
+            "Organización del almacén de materiales de toda la empresa (cientos de referencias) y control de stock."
+          ]
         }
       ]
     }
@@ -137,7 +167,7 @@
     "screenshots": "Capturas",
     "eventPlatform": {
       "status": "En desarrollo",
-      "name": "Plataforma de organización de eventos",
+      "name": "Plataforma de staffing para eventos",
       "meta": "Proyecto personal · Oct 2024 – actualidad",
       "problem": "Planificar el personal de un evento: saber cuánta gente necesita cada turno, quién se apunta, con qué especialidad y quién trabaja finalmente en cada turno, sin pasarse de las plazas de ningún puesto.",
       "solution": "El manager crea eventos y turnos con puestos por especialidad (p. ej. 6 camareros, 2 de barra). El staff se apunta con una de sus especialidades; el manager acepta, rechaza o asigna directamente, y el sistema nunca supera la capacidad de un puesto. Cada persona ve su agenda y el lineup de cada turno. Nace de mi propia experiencia gestionando barras en grandes eventos.",
@@ -150,7 +180,9 @@
         "Angular",
         "PrimeNG",
         "Docker",
-        "GitHub Actions"
+        "GitHub Actions",
+        "Vitest",
+        "Testcontainers"
       ],
       "diagram": {
         "label": "Diagrama de arquitectura simplificado",
@@ -171,9 +203,10 @@
       "highlights": [
         "Arquitectura hexagonal (puertos y adaptadores): las dependencias apuntan siempre hacia dentro, hacia el dominio.",
         "La integridad de los datos la garantiza el propio PostgreSQL (claves foráneas compuestas, índices únicos parciales), no solo el código.",
-        "Las reglas de capacidad se comprueban dentro de la misma transacción que escribe (Unit of Work).",
+        "Las reglas de capacidad se comprueban dentro de la misma transacción que escribe, evitando overbooking con peticiones concurrentes.",
         "Acceso por roles (admin · manager · staff) con sesiones JWT en cookies.",
-        "Más de 260 tests: unitarios, de integración HTTP y de repositorios contra PostgreSQL real (Testcontainers). El CI además ejecuta cada migración hacia arriba y hacia abajo."
+        "Más de 260 tests con Vitest: unitarios, de integración HTTP y de repositorios contra PostgreSQL real (Testcontainers). El CI además ejecuta cada migración hacia arriba y hacia abajo.",
+        "Desarrollo agéntico con Claude Code desde noviembre de 2026."
       ]
     },
     "items": [
@@ -233,36 +266,112 @@
   },
   "skills": {
     "title": "Habilidades",
-    "m365": "Microsoft 365",
-    "backend": "Backend",
-    "devops": "DevOps y herramientas",
-    "methodologies": "Metodologías",
-    "familiar": "Conocimientos de",
+    "groups": [
+      {
+        "title": "Microsoft 365",
+        "items": [
+          "Exchange Online (flujo de correo, cuarentena, phishing)",
+          "Entra ID (inicio de sesión, MFA, acceso condicional)",
+          "Defender",
+          "Purview (DLP, etiquetas de confidencialidad, retención, eDiscovery)",
+          "Azure"
+        ]
+      },
+      {
+        "title": "Scripting y herramientas",
+        "items": [
+          "PowerShell",
+          "Bash",
+          "Linux",
+          "SMTP",
+          "Microsoft Dynamics (DfM)"
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          "TypeScript",
+          "Node.js",
+          "Express.js",
+          "APIs REST",
+          "Arquitectura hexagonal",
+          "Control de acceso por roles con JWT",
+          "Socket.io"
+        ]
+      },
+      {
+        "title": "Bases de datos",
+        "items": [
+          "PostgreSQL 17",
+          "Knex.js (query builder y migraciones)",
+          "Prisma"
+        ]
+      },
+      {
+        "title": "Testing y DevOps",
+        "items": [
+          "Vitest",
+          "Testcontainers",
+          "Docker",
+          "Docker Compose",
+          "Git",
+          "GitHub Actions CI",
+          "Claude Code"
+        ]
+      },
+      {
+        "title": "Metodologías",
+        "items": [
+          "Agile (Scrum)"
+        ]
+      },
+      {
+        "title": "Conocimientos de",
+        "items": [
+          "Angular"
+        ]
+      }
+    ],
     "soft": "Habilidades personales",
     "softItems": [
       "Resolución de problemas",
-      "Comunicación",
+      "Responsabilidad bajo presión",
+      "Explicaciones técnicas claras",
       "Trabajo en equipo",
-      "Responsabilidad",
-      "Orientación al cliente",
-      "Adaptabilidad",
       "Aprendizaje continuo"
     ]
   },
   "education": {
-    "title": "Formación y certificaciones",
+    "title": "Formación y cursos",
     "educationTitle": "Formación",
-    "certificationsTitle": "Certificaciones",
+    "certificationsTitle": "Cursos",
     "items": [
       {
-        "name": "Backend Developer NodeJS",
-        "org": "Barcelona Activa / IT Academy",
-        "period": "2024 · 18 semanas"
+        "name": "Bootcamp Backend Developer NodeJS (18 semanas)",
+        "org": "IT Academy · Barcelona Activa",
+        "period": "2024"
       },
       {
-        "name": "Fundamentos de programación en JavaScript",
-        "org": "Barcelona Activa",
-        "period": "2024 · 7 semanas"
+        "name": "Estudios de Ingeniería Industrial (no finalizados)",
+        "org": "UTN, Argentina",
+        "period": "2012–2017"
+      },
+      {
+        "name": "Técnico Electromecánico",
+        "org": "E.T. N.º 11, Argentina",
+        "period": "2005–2011"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "SC-900 Exam Prep: Security, Compliance & Identity Fundamentals",
+        "org": "QA",
+        "period": "2025"
+      },
+      {
+        "name": "Fundamentos de JavaScript",
+        "org": "IT Academy",
+        "period": "2023–2024"
       },
       {
         "name": "ITS Python",
@@ -283,18 +392,6 @@
         "name": "Bartender Profesional",
         "org": "Instituto Argentino de Coctelería",
         "period": "2015"
-      },
-      {
-        "name": "Técnico Electromecánico",
-        "org": "E.T. N°11, Argentina",
-        "period": "2005–2011"
-      }
-    ],
-    "certifications": [
-      {
-        "name": "SC-900 Exam Prep",
-        "org": "QA",
-        "period": "Septiembre 2025"
       }
     ]
   },
@@ -307,7 +404,7 @@
       },
       {
         "name": "Inglés",
-        "level": "Avanzado"
+        "level": "Intermedio alto (B2)"
       },
       {
         "name": "Catalán",
@@ -315,13 +412,13 @@
       },
       {
         "name": "Francés",
-        "level": "Conversacional (A2–B1)"
+        "level": "Básico (A2)"
       }
     ]
   },
   "contact": {
     "title": "Contacto",
-    "text": "Abierto a nuevas oportunidades en soporte cloud, seguridad y desarrollo backend. La forma más rápida de contactarme es por email o LinkedIn.",
+    "text": "Abierto a nuevas oportunidades en soporte cloud, seguridad y desarrollo backend. Vivo en Barcelona y estoy abierto a puestos en remoto o híbridos; ciudadano de la UE. La forma más rápida de contactarme es por email o LinkedIn.",
     "emailSubject": "Contacto desde tu web CV",
     "sendEmail": "Enviar un email",
     "copyEmail": "Copiar email",

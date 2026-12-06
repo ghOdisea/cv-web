@@ -3,10 +3,10 @@
     <h2 id="skills-title" class="section__title">{{ t('skills.title') }}</h2>
 
     <div class="groups">
-      @for (g of groups; track g.key) {
-        <section class="card group" [attr.aria-labelledby]="'skills-' + g.key">
-          <h3 [id]="'skills-' + g.key" class="group__title">
-            {{ t('skills.' + g.key) }}
+      @for (g of groups(); track $index) {
+        <section class="card group" [attr.aria-labelledby]="'skills-group-' + $index">
+          <h3 [id]="'skills-group-' + $index" class="group__title">
+            {{ g.title }}
           </h3>
           <ul role="list" class="tags">
             @for (item of g.items; track item) {

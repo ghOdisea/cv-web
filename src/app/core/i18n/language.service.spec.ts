@@ -55,7 +55,7 @@ describe('LanguageService', () => {
     expect(service.lang()).toBe('es');
     expect(localStorage.getItem(LANG_STORAGE_KEY)).toBe('es');
     expect(document.documentElement.lang).toBe('es');
-    expect(TestBed.inject(Title).getTitle()).toContain('Back End Developer');
+    expect(TestBed.inject(Title).getTitle()).toContain('desarrollador backend');
     expect(document.querySelector('meta[name="description"]')?.getAttribute('content')).toContain(
       'Abierto a nuevas oportunidades',
     );

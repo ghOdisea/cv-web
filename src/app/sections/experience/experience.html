@@ -47,5 +47,14 @@
   <h3 class="role__title">
     {{ r.role }} <span class="role__company">· {{ r.company }}</span>
   </h3>
-  <p class="role__text muted">{{ r.text }}</p>
+  @if (r.text) {
+    <p class="role__text muted">{{ r.text }}</p>
+  }
+  @if (r.bullets?.length) {
+    <ul class="role__bullets muted">
+      @for (b of r.bullets; track $index) {
+        <li>{{ b }}</li>
+      }
+    </ul>
+  }
 </ng-template>

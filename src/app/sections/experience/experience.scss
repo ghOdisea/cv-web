@@ -46,8 +46,18 @@
   color: var(--color-text-muted);
 }
 
-.role__text {
+.role__text,
+.role__bullets {
   max-width: 46rem;
+}
+
+.role__bullets {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.25rem;
+
+  li + li {
+    margin-top: var(--space-1);
+  }
 }
 
 .group {
