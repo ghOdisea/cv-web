@@ -13,8 +13,8 @@ export const OPEN_TO_WORK = true;
  * Set to `true` once the file is added — until then the download button shows as disabled ("coming soon").
  */
 export const CV_PDF_AVAILABLE: Record<Lang, boolean> = {
-  en: false, // TODO: add public/cv/cv-en.pdf
-  es: false, // TODO: add public/cv/cv-es.pdf
+  en: true,
+  es: true,
 };
 
 export function cvPdfPath(lang: Lang): string {

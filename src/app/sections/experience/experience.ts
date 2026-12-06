@@ -8,7 +8,9 @@ export interface Role {
   role: string;
   company: string;
   period: string;
-  text: string;
+  /** Optional one-line summary shown above the bullets. */
+  text?: string;
+  bullets?: string[];
 }
 
 /** Collapsible block for experience outside tech (hospitality, industry). */

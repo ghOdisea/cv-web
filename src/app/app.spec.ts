@@ -61,18 +61,19 @@ describe('App sections', () => {
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;
 
-    expect(el.querySelectorAll('#experience > .container > .roles > .role').length).toBe(3);
+    expect(el.querySelectorAll('#experience > .container > .roles > .role').length).toBe(4);
+    expect(el.querySelector('#experience .role__bullets li')).not.toBeNull();
     const [hospitality, industry] = Array.from(
       el.querySelectorAll<HTMLDetailsElement>('#experience details'),
     );
     expect(hospitality.open).toBe(false);
-    expect(hospitality.querySelectorAll('.role').length).toBe(3);
+    expect(hospitality.querySelectorAll('.role').length).toBe(4);
     expect(industry.open).toBe(false);
     expect(industry.textContent).toContain('AutoCAD');
     expect(el.querySelector('.hero__status')?.textContent).toContain('Open to work');
 
     const caseStudy = el.querySelector('#projects .case');
-    expect(caseStudy?.textContent).toContain('Event Organization Platform');
+    expect(caseStudy?.textContent).toContain('Event staffing platform');
     expect(caseStudy?.querySelector('a')).toBeNull();
     expect(el.querySelectorAll('#projects .project').length).toBe(2);
   });
@@ -83,7 +84,7 @@ describe('App sections', () => {
     const el = fixture.nativeElement as HTMLElement;
 
     expect(el.querySelectorAll('#transferable tbody tr').length).toBe(5);
-    expect(el.querySelectorAll('#skills .group').length).toBe(6);
+    expect(el.querySelectorAll('#skills .group').length).toBe(8);
     expect(el.querySelector('#skills')?.textContent).toContain('Entra ID');
   });
 
@@ -92,7 +93,7 @@ describe('App sections', () => {
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;
 
-    expect(el.querySelectorAll('#education .item').length).toBe(8);
+    expect(el.querySelectorAll('#education .item').length).toBe(9);
     expect(el.querySelector('#education .item--cert')?.textContent).toContain('SC-900');
     expect(el.querySelectorAll('#languages .lang').length).toBe(4);
   });
