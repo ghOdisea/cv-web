@@ -73,22 +73,16 @@
         }
       </ul>
 
-      <h4 class="case__subtitle">{{ t('projects.screenshots') }}</h4>
-      <ul role="list" class="shots">
-        @for (shot of cs.screenshots; track shot.src) {
-          <li>
-            <img [src]="shot.src" [alt]="shot.alt" loading="lazy" decoding="async" width="1600" height="1000" />
-          </li>
-        } @empty {
-          <!-- TODO: add screenshots to public/projects/event-platform/ and list them in i18n projects.eventPlatform.screenshots -->
-          @for (slot of placeholderSlots; track slot) {
-            <li class="shots__placeholder">
-              <app-icon name="image" />
-              <span>{{ t('projects.screenshotSoon') }}</span>
+      @if (cs.screenshots.length) {
+        <h4 class="case__subtitle">{{ t('projects.screenshots') }}</h4>
+        <ul role="list" class="shots">
+          @for (shot of cs.screenshots; track shot.src) {
+            <li>
+              <img [src]="shot.src" [alt]="shot.alt" loading="lazy" decoding="async" width="1600" height="1000" />
             </li>
           }
-        }
-      </ul>
+        </ul>
+      }
     </article>
 
     <ul role="list" class="projects">
@@ -107,7 +101,6 @@
               <li class="tag">{{ tag }}</li>
             }
           </ul>
-          <!-- TODO: Incloumap link -->
           @if (p.link) {
             <a class="project__link" [href]="p.link" target="_blank" rel="noopener noreferrer">
               {{ p.linkLabel }} <app-icon name="external" />

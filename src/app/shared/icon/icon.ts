@@ -9,8 +9,7 @@ export type IconName =
   | 'check'
   | 'chevron'
   | 'lock'
-  | 'external'
-  | 'image';
+  | 'external';
 
 /** Decorative inline SVG icon (always aria-hidden; label the parent control instead). */
 @Component({
